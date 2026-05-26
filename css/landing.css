@@ -1,0 +1,188 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-image: url("../image/school.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.text-logo {
+  color: white !important;
+  font-family: Garamond;
+  font-size: 1rem;
+  margin-top: 200px !important;
+  font-style: bold !important;
+}
+
+.nav-link {
+  color: white !important;
+  font-family: Garamond;
+  margin-right: 50px !important;
+  font-style: bold !important;
+}
+
+.nav-link:hover {
+  color: coral !important;
+}
+
+.nav-link:focus {
+  color: black !important;
+}
+
+.hero-text {
+  color: white !important;
+  font-family: Garamond;
+  font-size: 4rem !important;
+  margin-top: 150px;
+  margin-left: 50px;
+}
+
+.text-hero {
+  color: #fff;
+  margin-left: 50px;
+  font-family: Garamond;
+}
+
+/* SECTION 2 */
+.hero-section-2 {
+  margin-top: 200px;
+  background-color: #fdfbf0;
+  height: 600px;
+  position: relative;
+  padding: 60px 80px;
+}
+
+.text-judul {
+  margin-top: 0 !important;
+  text-align: center;
+}
+
+.text-judul h1 {
+  font-size: 40px;
+  font-weight: normal;
+  margin-bottom: 40px;
+  font-family: Garamond;
+}
+
+.paragraf {
+  width: 60%;
+  padding: 0;
+  margin-left: 0;
+}
+
+.paragraf p {
+  font-size: 20px;
+  line-height: 1.8;
+  text-align: justify;
+  text-indent: 50px;
+  margin-bottom: 20px;
+}
+
+.logo {
+  position: absolute;
+  right: 80px;
+  top: 160px;
+  width: 15rem;
+}
+
+/* SECTION 3 */
+
+.hero-section-3 {
+  background-color: #D9DFCC;
+  padding: 90px 25px;
+}
+
+.text-judul-3 {
+  text-align: center;
+  font-family: Garamond, serif;
+  margin-bottom: 10px !important;
+}
+
+.card {
+  border: none;
+  border-radius: 40px;
+  overflow: hidden;
+  height: 100%;
+  font-size: 10px;
+}
+
+.visi-card,
+.daftar-card {
+  background-color: #ffffff;
+}
+
+.misi-card,
+.dulang-card {
+  background-color: #7d8256;
+  color: #dad8b3;
+}
+
+/* SECTION 4 */
+.hero-section-4{
+  background-color: #fdfbf0;
+  padding: 115px 25px;
+}
+
+.card-body {
+  padding: 40px;
+  min-height: 200px;
+}
+
+.list,
+.list-2,
+.list-3 {
+  padding-left: 20px;
+  margin-top: 20px;
+}
+
+.list li {
+  margin-bottom: 15px;
+  color: #dad8b3;
+}
+
+.list-2 li {
+  margin-bottom: 15px;
+  color: #7d8256;
+  list-style: none;
+}
+
+.list-3 li {
+  margin-bottom: 15px;
+  color: #dad8b3;
+  list-style: none;
+}
+
+.text-tengah {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 250px;
+}
+
+/* FOOTER */
+.container{
+color: #fff;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.info{
+  display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 30px;
+}
+
+a:hover{
+  color: #7d8256;
+}
+a{
+  text-decoration: none !important;
+color: #fff;
+}
+
